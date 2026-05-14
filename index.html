@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+  <main>
+    <div class="container">
+      <fieldset>
+        <legend>Dados Pessoais</legend>
+      <form class="form_area" action="" method="post">           
+        <div class="conteudo">
+          <label for="fullname">Nome Completo</label>
+          <input type="text" id="fullname" placeholder="Nome Completo" name="nome_do_usuario" required>
+          <label for="data">Data de Nascimento</label>
+          <input type="date" id="data" name="data_nascimento" required>
+          <label for="celular">Celular</label>
+          <input type="tel" id="celular" maxlength="11" inputmode="numeric" name="celular" autocomplete="off"
+            placeholder="(00) 00000-0000" oninput="this.value = this.value.replace(/\D/g, '')" required>
+          <label for="sexo">Gênero</label>
+          <select name="sexo" id="sexo" required>
+            <option value="">Selecione</option>
+            <option value="Masculino">Masculino</option>
+            <option value="Feminino">Feminino</option>
+          </select>
+          <label for="nome_da_mae">Nome da Mãe</label>
+          <input type="text" id="nome_da_mae" name="nome_da_mae" placeholder="Nome da sua Mãe" required>
+          <label for="nome_do_pai">Nome do Pai</label>
+          <input type="text" id="nome_do_pai" name="nome_do_pai" placeholder="Nome do seu Pai" required>
+          <label for="telefone">Telefone</label>
+          <input type="tel" id="telefone" maxlength="8" inputmode="numeric" name="telefone" autocomplete="off"
+            placeholder="0000-0000" oninput="this.value = this.value.replace(/\D/g, '')" required>
+        </div>
+        <div class="conteudo"> 
+          <label for="cpf">CPF</label>
+          <input type="tel" id="cpf" maxlength="11" inputmode="numeric" name="cpf_user" autocomplete="off"
+            placeholder="000.000.000-00" oninput="this.value = this.value.replace(/\D/g, '')" required>
+          <label for="escolaridade">Escolaridade</label>
+          <select name="escolaridade" id="escolaridade">
+            <option value="">Selecione</option>
+            <option value="Ensino_Fundamental">Ensino Fundamental</option>
+            <option value="Ensino_Medio">Ensino Médio</option>
+            <option value="Ensino_Superior">Ensino Superior</option>
+            <option value="Pos-Graduacao">Pós-Graduação</option>
+          </select>
+          <label for="cep">CEP</label>
+          <input type="tel" id="cep" maxlength="8" inputmode="numeric" name="cep" autocomplete="off"
+            placeholder="00000-000" oninput="this.value = this.value.replace(/\D/g, '')" required>
+          <label for="cidade">Cidade</label>
+          <input type="text" id="cidade" name="cidade" placeholder="Sua Cidade" required>
+          <label for="endereco">Endereço</label>
+          <input type="text" id="endereco" name="endereco" placeholder="Nome da Rua" required>
+          <label for="numero">Numero</label>
+          <input type="tel" id="numero" maxlength="4" inputmode="numeric" name="numero" autocomplete="off"
+            placeholder="0000" oninput="this.value = this.value.replace(/\D/g, '')" required>
+          <label for="bairro">Bairro</label>
+          <input type="text" id="bairro" name="bairro" placeholder="Seu Bairro" required>         
+        </div>
+        <div class="btn_enviar">      
+          <button type="submit">ENVIAR</button> 
+        </div>
+      </fieldset> 
+      </form>
+    </div>
+  </main>
+</body>
+</html>
